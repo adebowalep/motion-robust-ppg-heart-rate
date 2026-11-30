@@ -3,6 +3,7 @@ data/*
 !data/README.md
 *.mat
 *.npz
+*.pkl
 
 # Python
 __pycache__/

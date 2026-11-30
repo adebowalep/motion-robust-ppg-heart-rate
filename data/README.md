@@ -17,6 +17,20 @@ The dataset authors allow free use for academic research with citation:
 > physical exercise," IEEE Trans. Biomed. Eng., 62(2):522-531, 2015.
 > doi:10.1109/TBME.2014.2359372
 
+## `data/ppg_dalia/` (independent evaluation)
+
+PPG-DaLiA, downloaded from <https://archive.ics.uci.edu/dataset/495/ppg+dalia>,
+laid out as `data/ppg_dalia/S1/S1.pkl` ... `S15/S15.pkl`. The files are Python
+pickles, which can run code when loaded: use only the official download.
+
+The UCI page lists CC BY 4.0, while the authors' page
+(<https://ubi29.informatik.uni-siegen.de/usi/data_ppgdalia.html>) allows
+scientific, non-commercial use. This project follows the stricter terms.
+
+> A. Reiss, I. Indlekofer, P. Schmidt, K. Van Laerhoven, "Deep PPG: Large-Scale
+> Heart Rate Estimation with Convolutional Neural Networks," Sensors,
+> 19(14):3079, 2019. Dataset: doi:10.24432/C53890
+
 ## `data/crisdb/` (resting heart rate)
 
 One `<subject>.npz` file per recording with an `hr` array (BPM at 1 Hz), plus
