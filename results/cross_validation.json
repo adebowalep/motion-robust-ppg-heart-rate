@@ -1,0 +1,161 @@
+{
+  "n_configurations": 486,
+  "held_out_pooled_mae90": 1.6296922269225904,
+  "held_out_pooled_mae": 2.1987860675147792,
+  "in_sample_best_mae90": 1.5862785889851023,
+  "in_sample_best": {
+    "anc_lags": 4,
+    "motion_suppression": 0.1,
+    "evidence_exponent": 1.5,
+    "evidence_floor": 0.2,
+    "transition_std_bpm": 4.0,
+    "reset_prob": 0.0001
+  },
+  "grid_mae90_median": 1.7462723474117663,
+  "grid_mae90_worst": 2.2900628330098667,
+  "folds": [
+    {
+      "held_out_subject": "01",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.2,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 0.0001
+      },
+      "train_mae90": 1.5086685235297472,
+      "held_out_mae90": 2.199763000129843
+    },
+    {
+      "held_out_subject": "02",
+      "selected": {
+        "anc_lags": 6,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.1,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 0.0001
+      },
+      "train_mae90": 1.5713458236673954,
+      "held_out_mae90": 1.6243391080325176
+    },
+    {
+      "held_out_subject": "03",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.05,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.6344707530010971,
+      "held_out_mae90": 0.7579278638461114
+    },
+    {
+      "held_out_subject": "04",
+      "selected": {
+        "anc_lags": 2,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.05,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.505144697455147,
+      "held_out_mae90": 2.2189025411043204
+    },
+    {
+      "held_out_subject": "05",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.05,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.6533148130418023,
+      "held_out_mae90": 0.8902920650574694
+    },
+    {
+      "held_out_subject": "06",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.1,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.2,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.5732509493520022,
+      "held_out_mae90": 1.7288957374302716
+    },
+    {
+      "held_out_subject": "07",
+      "selected": {
+        "anc_lags": 6,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.1,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 0.0001
+      },
+      "train_mae90": 1.5607507018619524,
+      "held_out_mae90": 1.8690232053380829
+    },
+    {
+      "held_out_subject": "08",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.2,
+        "transition_std_bpm": 5.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.6690476126950444,
+      "held_out_mae90": 0.8746418741088463
+    },
+    {
+      "held_out_subject": "10",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.1,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.4068657001577995,
+      "held_out_mae90": 3.544048838490897
+    },
+    {
+      "held_out_subject": "11",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.05,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.5940194248956763,
+      "held_out_mae90": 1.3204606344399896
+    },
+    {
+      "held_out_subject": "12",
+      "selected": {
+        "anc_lags": 4,
+        "motion_suppression": 0.0,
+        "evidence_exponent": 1.5,
+        "evidence_floor": 0.05,
+        "transition_std_bpm": 4.0,
+        "reset_prob": 1e-06
+      },
+      "train_mae90": 1.64324525283986,
+      "held_out_mae90": 1.0334543668708762
+    }
+  ]
+}
