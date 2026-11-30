@@ -14,7 +14,7 @@ dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4"]
 [project.optional-dependencies]
 figures = ["matplotlib>=3.6"]
 notebooks = ["matplotlib>=3.6", "jupyter>=1.0"]
-dev = ["pytest>=7", "ruff>=0.5"]
+dev = ["pytest>=7", "ruff==0.11.11"]
 
 [project.scripts]
 ppg-hr = "ppg_hr.cli:main"
@@ -28,3 +28,8 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 90
+
+[tool.ruff.lint]
+# Syntax errors, import errors and pyflakes checks, stated explicitly so that
+# newer ruff releases cannot change what CI enforces.
+select = ["E4", "E7", "E9", "F"]
