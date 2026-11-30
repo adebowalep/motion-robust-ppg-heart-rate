@@ -20,6 +20,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install -e ".[dev]"
-      - run: ruff check src scripts tests
+      - run: pip install -e ".[dev,app]"
+      - run: ruff check src scripts tests app
       - run: pytest -q

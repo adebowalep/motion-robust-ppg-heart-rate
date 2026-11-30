@@ -71,6 +71,15 @@ All 23 configurations: [results/experiment_log.csv](results/experiment_log.csv).
 
 These are associations in a historical patient cohort, not causal or diagnostic findings. Details: [docs/resting_heart_rate.md](docs/resting_heart_rate.md).
 
+## Interactive demo
+
+```bash
+pip install -e ".[app]"
+streamlit run app/streamlit_app.py
+```
+
+Simulate a recording (heart rate, arm swing, motion and noise) or upload a CSV with columns `ppg, acc_x, acc_y, acc_z`, then inspect spectra, estimates and confidence. Try the *arm swing equals heart rate* scenario to see the method fail: the estimate can settle on a wrong frequency while confidence stays moderately high. The simulator is a simplified model and is not evidence of accuracy.
+
 ## Quick start
 
 ```bash
@@ -103,7 +112,8 @@ Inputs are equal-length 1-D arrays covering at least one 8 s window. The first e
 ## Repository layout
 
 ```
-src/ppg_hr/        package: preprocessing, motion, tracking, pipeline, evaluation, resting, cli
+src/ppg_hr/        package: preprocessing, motion, tracking, pipeline, evaluation, resting, demo, cli
+app/               Streamlit demo
 scripts/           regenerate every result and figure
 tests/             synthetic-signal and data tests
 notebooks/         guided walkthroughs with outputs
@@ -116,7 +126,7 @@ data/              instructions only; no data is committed
 
 - Young adults on a treadmill with a single wrist device; expect worse performance in daily life, sleep, older people, other skin tones or arrhythmia.
 - Offline processing: the zero-phase filter needs the whole recording. A device would need causal filtering and re-validation.
-- Weakest when arm-swing cadence equals heart rate, during irregular movement and in the first seconds.
+- Weakest when arm-swing cadence equals heart rate, during irregular movement and in the first seconds. In simulation, confidence can stay moderately high on a wrong estimate in the first case.
 - An estimate is produced even without a usable pulse signal; there is no wear detection.
 - Not a medical device. Not for diagnosis or treatment.
 
