@@ -1,5 +1,12 @@
 # Motion-robust heart rate from wrist PPG
 
+[![tests](https://github.com/adebowalep/motion-robust-ppg-heart-rate/actions/workflows/tests.yml/badge.svg)](https://github.com/adebowalep/motion-robust-ppg-heart-rate/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+
 Estimates heart rate from a wrist optical (PPG) sensor during running, using a 3-axis accelerometer to remove movement artefacts, and reports how much each estimate can be trusted. A companion analysis studies resting heart rate by age and sex in day-long recordings from post-heart-attack patients.
 
 ![Noise cancellation exposes the pulse](docs/images/noise_cancellation.png)
